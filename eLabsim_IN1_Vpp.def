@@ -1,0 +1,6 @@
+EXPORTS
+    LtCreateObject
+    LtDestroyObject
+    LtResetModule
+    LtShowWindow
+    LtDLLMain

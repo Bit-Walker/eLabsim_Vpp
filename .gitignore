@@ -1,0 +1,8 @@
+# 构建产物
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.exe
+*.dll
